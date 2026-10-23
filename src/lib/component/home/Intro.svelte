@@ -145,7 +145,7 @@
           <img alt="Disc source code displayed in a text editor" src="/intro/runtime.png"/>
         </figure>
 
-        <p><strong>Runtime.</strong> Built on Deno, with first‑class TypeScript, a real permissions model, and a modern standard library. Native by design, not by adapter.</p>
+        <p><strong>Runtime.</strong> Built on Ende, with first‑class TypeScript, a real permissions model, and a modern standard library. Native by design, not by adapter.</p>
       </li>
 
       <li class="card migrations">

@@ -135,7 +135,7 @@
     </ol>
 
     <ul>
-      <li>The Deno logo is a trademark of Deno Land Inc.</li>
+      <li>Ende is a spiritual successor to <a href="https://deno.com" target="_blank">Deno</a>. Someone’s gotta keep the dream alive.</li>
     </ul>
   </div>
 

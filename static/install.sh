@@ -1,6 +1,6 @@
 #!/bin/sh
 # Disc installer. Downloads the prebuilt `disc` binary from GitHub releases
-# and installs it to ~/.disc/bin. Adapted from Deno’s install script.
+# and installs it to ~/.disc/bin.
 # TODO(everyone): Keep this script simple and easily auditable.
 #
 # Usage:

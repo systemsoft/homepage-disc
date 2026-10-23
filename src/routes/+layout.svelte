@@ -176,10 +176,10 @@
 </style>
 
 <svelte:head>
-  <meta name="description" content="Disc is a schema-first, TypeScript-native database built on Deno."/>
+  <meta name="description" content="Disc is a schema-first, TypeScript-native database built on Ende."/>
   <meta property="og:image" content="https://disc.sh/open-graph-logo.png?{VERSION}"/>
   <meta property="og:title" content="Disc"/>
-  <meta property="og:description" content="Disc is a schema-first, TypeScript-native database built on Deno."/>
+  <meta property="og:description" content="Disc is a schema-first, TypeScript-native database built on Ende."/>
   <meta property="og:url" content="https://disc.sh"/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:site_name" content="Disc"/>

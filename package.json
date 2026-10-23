@@ -5,19 +5,19 @@
   },
   "dependencies": {
     "@inc/uchu": "^3.0.0",
-    "@netopwibby/dedent": "npm:@jsr/netopwibby__dedent"
+    "@netopwibby/dedent": "npm:@jsr/netopwibby__dedent@^0.1.0"
   },
   "devDependencies": {
-    "@sveltejs/adapter-node": "^5.5.7",
-    "@sveltejs/kit": "^2.70.3",
-    "@sveltejs/vite-plugin-svelte": "^7.3.0",
+    "@sveltejs/adapter-node": "^6.0.0",
+    "@sveltejs/kit": "^3.1.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "chronver": "^2020.6.18",
-    "del-cli": "^7.0.0",
-    "sass-embedded": "^1.104.1",
-    "svelte": "^5.57.0",
-    "svelte-check": "^4.7.6",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.0"
+    "del-cli": "^8.0.1",
+    "sass-embedded": "^1.106.1",
+    "svelte": "^5.57.2",
+    "svelte-check": "^4.7.7",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vite": "^8.3.5"
   },
   "name": "disc-homepage",
   "private": true,
