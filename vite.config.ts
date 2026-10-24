@@ -12,6 +12,9 @@ export default defineConfig({
   plugins: [
     sveltekit({
       adapter: adapter(),
+      alias: {
+        "$lib": "src/lib"
+      },
       compilerOptions: {
         runes: ({ filename }) => filename.split(/[/\\]/).includes("node_modules") ? undefined : true
       },
