@@ -8,7 +8,6 @@
 
   let copied = $state(false);
   let wantServerInstall = $state(false);
-  let visible = $state(false);
   let y = $state(0);
   let scrollAmount = $derived(Math.round(y / 15));
 </script>
