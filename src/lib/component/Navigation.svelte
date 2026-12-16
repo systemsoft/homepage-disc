@@ -77,7 +77,7 @@
     <div class="undershirt">
       <a href="https://disc.md">Documentation</a>
       <a href="https://github.com/systemsoft/disc">Code Repository</a>
-      <a href="https://discord.gg/UFNgetsZqB" target="_blank">Discord</a>
+      <a href="https://imagination.industries/disc" target="_blank">Forum</a>
       <a href="https://pr.inc.sh/@disc" target="_blank">Mastodon</a>
       <a href="https://bsky.app/profile/disc.sh" target="_blank">Bluesky</a>
     </div>
